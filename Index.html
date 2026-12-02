@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreyansh Purwar — Iron, C &amp; AI Lab | GLA University</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            surface: '#111115',
+            surface2: '#18181f',
+            lime: '#a3e635',
+            cyan: '#22d3ee',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #09090b;
+      color: #f4f4f5;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(163, 230, 53, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 25%, rgba(34, 211, 238, 0.08), transparent 35%);
+    }
+    .grid-bg {
+      background-size: 32px 32px;
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    }
+    .glass-card {
+      background: rgba(17, 17, 21, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-card:hover {
+      border-color: rgba(163, 230, 53, 0.3);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-lime selection:text-obsidian grid-bg">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-obsidian/80 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 font-mono text-sm font-bold tracking-tight">
+        <span class="w-2.5 h-2.5 rounded-full bg-lime animate-pulse"></span>
+        <span>SHREYANSH<span class="text-lime">.DEV</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-400">
+        <a href="#strength-lab" class="hover:text-lime transition">Strength &amp; Bulk Lab</a>
+        <a href="#c-sandbox" class="hover:text-cyan transition">C &amp; DSA Trace</a>
+        <a href="#ai-roadmap" class="hover:text-lime transition">AI &amp; Reels Studio</a>
+        <a href="#deploy-guide" class="hover:text-cyan transition">Submission URL</a>
+      </nav>
+      <button onclick="copyRoll()" id="rollBtn" class="font-mono text-xs px-3 py-1.5 rounded-lg bg-surface2 border border-white/10 hover:border-lime/50 text-zinc-200 flex items-center gap-2 transition">
+        <span>ID: 12615001493</span>
+        <span id="rollCopyStatus" class="text-lime">Copy</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-16">
+
+    <!-- Hero Section -->
+    <section class="glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+      <div class="flex flex-wrap items-center gap-2 mb-5">
+        <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-lime/15 text-lime border border-lime/30">
+          B.Tech CSE Core • 1st Year
+        </span>
+        <span class="px-3 py-1 rounded-full text-xs font-mono font-medium bg-cyan/15 text-cyan border border-cyan/30">
+          GLA University, Mathura
+        </span>
+        <span class="px-3 py-1 rounded-full text-xs font-mono text-zinc-400 bg-white/5 border border-white/10">
+          2nd-Year Track: AI &amp; Data Science
+        </span>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            Shreyansh Purwar
+            <span class="block text-xl sm:text-2xl font-mono font-normal text-zinc-400 mt-1">
+              // Iron Analytics, Low-Level C &amp; Visual Storytelling
+            </span>
+          </h1>
+          <p class="text-zinc-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            First-year Computer Science undergraduate engineering hypertrophy through progressive overload at 5:30 PM, tracing memory stacks in C, and building toward Data Science &amp; AI.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#strength-lab" class="px-5 py-2.5 rounded-xl bg-lime text-obsidian font-semibold text-sm hover:brightness-110 transition">
+              Launch Strength Lab
+            </a>
+            <a href="#c-sandbox" class="px-5 py-2.5 rounded-xl bg-surface2 text-white border border-white/15 font-semibold text-sm hover:border-cyan transition">
+              Run C Trace Sandbox
+            </a>
+          </div>
+        </div>
+
+        <!-- Telemetry Grid -->
+        <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+          <div class="p-4 rounded-2xl bg-surface2/90 border border-white/10">
+            <div class="text-xs font-mono text-zinc-400">DEADLIFT PR / GOAL</div>
+            <div class="text-2xl font-extrabold text-lime mt-1">90 kg <span class="text-sm font-normal text-zinc-400">/ 110 kg</span></div>
+            <div class="w-full bg-zinc-800 h-1.5 rounded-full mt-2.5 overflow-hidden">
+              <div class="bg-lime h-full rounded-full" style="width: 81.8%"></div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-surface2/90 border border-white/10">
+            <div class="text-xs font-mono text-zinc-400">CURRENT BODYWEIGHT</div>
+            <div class="text-2xl font-extrabold text-cyan mt-1">49.0 kg</div>
+            <div class="text-xs text-zinc-400 mt-2">+3.5 kg Hostel Lean Bulk</div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-surface2/90 border border-white/10">
+            <div class="text-xs font-mono text-zinc-400">PRIMARY STACK</div>
+            <div class="text-lg font-bold text-white mt-1 font-mono">C &rarr; C++ / DSA</div>
+            <div class="text-xs text-zinc-400 mt-2">Pointers, Arrays &amp; Logic</div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-surface2/90 border border-white/10">
+            <div class="text-xs font-mono text-zinc-400">CREATINE PROTOCOL</div>
+            <div class="text-lg font-bold text-white mt-1">2.5 g / day</div>
+            <div class="text-xs text-zinc-400 mt-2">250 ml Hydration + Mess Bulk</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Strength & Hostel Bulk Lab -->
+    <section id="strength-lab" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-lime">01 // Hypertrophy &amp; Telemetry</span>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1">Strength &amp; Hostel Bulk Lab</h2>
+        </div>
+        <p class="text-sm text-zinc-400">Interactive 1RM estimator, Olympic barbell loader, and vegetarian + egg hostel macro planner.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-6">
+        <!-- 1RM & Barbell Plate Calculator -->
+        <div class="glass-card rounded-2xl p-6 space-y-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-lg">Deadlift 1RM &amp; Barbell Plate Loader</h3>
+            <span
